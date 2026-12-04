@@ -1,7 +1,7 @@
 {
     "$schema": "node_modules/wrangler/config-schema.json",
     "main": "@tanstack/react-start/server-entry",
-    "name": "webosumania",
+    "name": "osu-mania-webport",
     "compatibility_date": "2025-09-08",
     "compatibility_flags": [
         "nodejs_compat"
@@ -9,15 +9,15 @@
     "kv_namespaces": [
         {
             "binding": "OSU_API",
-            "id": "4c393a66c157468282b7e336b1627cd6"
+            "id": "75c8d0b021ba44c2b11ce52332c78c62"
         },
         {
             "binding": "BEATMAP_SETS",
-            "id": "e24512f619c648009717ac1c53a9f685"
+            "id": "42114d11a89c4d26a44081d92f31abc7"
         },
         {
             "binding": "BEATMAP_SET_DATA",
-            "id": "db5d38d39f9b497f994b4783b226b338"
+            "id": "31f8d3136565453388749656ce410153"
         }
     ],
     "migrations": [
